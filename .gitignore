@@ -1,0 +1,12 @@
+/target
+**/*.rs.bk
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# App data (created at runtime)
+contacts.json
